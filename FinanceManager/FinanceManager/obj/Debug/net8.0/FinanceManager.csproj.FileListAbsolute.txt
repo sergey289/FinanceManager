@@ -1,0 +1,17 @@
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\FinanceManager.exe
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\FinanceManager.deps.json
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\FinanceManager.runtimeconfig.json
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\FinanceManager.dll
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\FinanceManager.pdb
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\bin\Debug\net8.0\NodaTime.dll
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.csproj.AssemblyReference.cache
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.AssemblyInfoInputs.cache
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.AssemblyInfo.cs
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.csproj.CoreCompileInputs.cache
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceM.CEC114FE.Up2Date
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.dll
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\refint\FinanceManager.dll
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.pdb
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\FinanceManager.genruntimeconfig.cache
+C:\Users\serge\OneDrive\Рабочий стол\FinanceManager\FinanceManager\obj\Debug\net8.0\ref\FinanceManager.dll
